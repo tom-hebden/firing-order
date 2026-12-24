@@ -73,7 +73,7 @@ In the program's folder, run `./firing-order` (just `firing-order` in the Window
 | `V` | Clutch | `C` | Microphone: outside, engine bay, cabin |
 | `Space` | Blip the throttle | `A` | Let it drive itself |
 | `0`-`9` | Hold a throttle position | `R` | Record to a WAV file |
-| `E` | Ignition | `+` `-` / `Q` | Volume / quit |
+| `E` / `K` | Ignition / cold start | `+` `-` / `Q` | Volume / quit |
 
 **Launch control:** in first gear, hold the brake and the gas together, then let go of the brake. Most of the cars and bikes have it.
 
